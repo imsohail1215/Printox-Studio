@@ -1,0 +1,6 @@
+{
+  "name": "Daily Expenses Tracker",
+  "description": "A simple, clean, minimalist Daily Expenses Tracker with automatic balance, savings, weekly/daily reports, and category analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
